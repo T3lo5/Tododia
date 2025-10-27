@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="#E3F2FD">
+
+    <Button
+        android:id="@+id/btnBomDia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="☀️ Bom Dia"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:padding="20dp"
+        android:layout_margin="8dp"
+        android:background="#FF9800"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnBoaTarde"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌤️ Boa Tarde"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:padding="20dp"
+        android:layout_margin="8dp"
+        android:background="#FFC107"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btnBoaNoite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌙 Boa Noite"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:padding="20dp"
+        android:layout_margin="8dp"
+        android:background="#2196F3"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
